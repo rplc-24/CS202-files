@@ -1,0 +1,18 @@
+hello
+goodbye
+thank you
+yes
+no
+cat
+dog
+water
+food
+house
+friend
+love
+school
+teacher
+student
+book
+sun
+moon
